@@ -41,7 +41,7 @@ Example prompts once connected:
 
 ## Quick start
 
-1. Get the plugin from the [AI Gateway product page](https://1teamsoftware.com/product/ai-gateway-pro/) (choose *Free Version*, or buy PRO) and upload the zip under *Plugins → Add Plugin → Upload Plugin*, then activate it.
+1. Download the free plugin zip from [Releases](https://github.com/1TeamSoftware/woocommerce-mcp/releases/latest) (or get PRO from the [product page](https://1teamsoftware.com/product/ai-gateway-pro/)) and upload the zip under *Plugins → Add Plugin → Upload Plugin*, then activate it.
 2. Open **1TeamSoftware → AI Gateway → Connection**. If the *MCP Adapter* line in Status isn't Active, click its install or activate button.
 3. On *Access & Roles*, turn on your role. On *Permissions*, allow what the AI may use. On *Integrations*, turn on WooCommerce.
 4. Add the endpoint to your client (configs below) and approve the sign-in page that opens.
