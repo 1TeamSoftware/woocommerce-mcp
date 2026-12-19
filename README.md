@@ -1,5 +1,7 @@
 # WooCommerce MCP Server (AI Gateway)
 
+[![1TeamSoftware/woocommerce-mcp MCP server](https://glama.ai/mcp/servers/1TeamSoftware/woocommerce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/1TeamSoftware/woocommerce-mcp)
+
 Give Claude, ChatGPT, Cursor, Claude Code or Gemini CLI access to your WooCommerce store over the Model Context Protocol. You decide, role by role, what each AI app may read, write or delete.
 
 **AI Gateway** is a WordPress plugin. Install it on your store, and the store itself becomes the MCP server. You don't host a separate service or copy store API keys into your AI tools. Each store serves its own endpoint:
